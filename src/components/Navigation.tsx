@@ -58,7 +58,7 @@ const Navigation = () => {
             onClick={() => scrollToSection('home')}
             className="material-headline-6 text-primary font-medium hover:text-primary-variant material-transition"
           >
-            Alex Thompson
+            Kamlesh Fatania
           </button>
 
           {/* Desktop Navigation */}

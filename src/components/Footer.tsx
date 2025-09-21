@@ -16,30 +16,25 @@ const Footer = () => {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
             {/* Brand Column */}
             <div className="lg:col-span-2">
-              <h3 className="material-headline-6 text-primary mb-4">Alex Thompson</h3>
+              <h3 className="material-headline-6 text-primary mb-4">Kamlesh Fatania</h3>
               <p className="material-body-2 text-muted-foreground mb-6 max-w-md">
-                Strategic business consultant specializing in digital transformation, 
-                organizational development, and executive leadership. Driving meaningful 
-                change for organizations worldwide.
+                Senior procurement and supply chain professional with 31+ years of experience 
+                across FMCG, pharmaceutical, chemical, and textile industries. Expert in strategic 
+                sourcing, global procurement, and operational excellence.
               </p>
               <div className="flex space-x-3">
                 <MaterialButton variant="ghost" size="icon" asChild>
-                  <a href="mailto:alex.thompson@consulting.com" className="hover:text-primary">
+                  <a href="mailto:kamlesh.fatania@dabur.com" className="hover:text-primary">
                     <Mail className="h-5 w-5" />
                   </a>
                 </MaterialButton>
                 <MaterialButton variant="ghost" size="icon" asChild>
-                  <a href="https://linkedin.com/in/alexthompson" target="_blank" rel="noopener noreferrer" className="hover:text-primary">
+                  <a href="https://linkedin.com/in/kamleshfatania" target="_blank" rel="noopener noreferrer" className="hover:text-primary">
                     <Linkedin className="h-5 w-5" />
                   </a>
                 </MaterialButton>
                 <MaterialButton variant="ghost" size="icon" asChild>
-                  <a href="https://twitter.com/alexthompson" target="_blank" rel="noopener noreferrer" className="hover:text-primary">
-                    <Twitter className="h-5 w-5" />
-                  </a>
-                </MaterialButton>
-                <MaterialButton variant="ghost" size="icon" asChild>
-                  <a href="tel:+15551234567" className="hover:text-primary">
+                  <a href="tel:+919800000000" className="hover:text-primary">
                     <Phone className="h-5 w-5" />
                   </a>
                 </MaterialButton>
@@ -48,14 +43,14 @@ const Footer = () => {
 
             {/* Services Column */}
             <div>
-              <h4 className="material-headline-6 text-foreground mb-4">Services</h4>
+              <h4 className="material-headline-6 text-foreground mb-4">Expertise</h4>
               <ul className="space-y-2">
                 {[
-                  'Strategic Planning',
-                  'Digital Transformation',
-                  'Executive Coaching',
-                  'Process Optimization',
-                  'Innovation Consulting'
+                  'Strategic Sourcing',
+                  'Supply Chain Management',
+                  'Procurement Consulting',
+                  'Import/Export Operations',
+                  'Cost Optimization'
                 ].map((service) => (
                   <li key={service}>
                     <span className="material-body-2 text-muted-foreground hover:text-foreground material-transition cursor-pointer">
@@ -97,13 +92,13 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row items-center justify-between pt-8 border-t border-border">
             <div className="flex items-center space-x-6 mb-4 md:mb-0">
               <p className="material-body-2 text-muted-foreground">
-                © {currentYear} Alex Thompson Consulting. All rights reserved.
+                © {currentYear} Kamlesh Fatania. All rights reserved.
               </p>
             </div>
             
             <div className="flex items-center space-x-6">
               <span className="material-body-2 text-muted-foreground">
-                Available for new projects
+                Available for consulting projects
               </span>
               <MaterialButton
                 variant="ghost"
