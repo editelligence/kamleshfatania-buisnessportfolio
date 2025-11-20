@@ -61,13 +61,6 @@ const Contact = () => {
       description: "Professional network and experience"
     },
     {
-      icon: Calendar,
-      label: "Schedule Meeting",
-      href: "https://calendly.com/kamleshfatania",
-      color: "text-secondary",
-      description: "Book a consultation call"
-    },
-    {
       icon: Building2,
       label: "Company Profile",
       href: "https://www.dabur.com",
@@ -205,7 +198,7 @@ const Contact = () => {
               {/* Social Links */}
               <MaterialCard elevation={2} className="hover-lift">
                 <MaterialCardHeader>
-                  <MaterialCardTitle>Connect & Learn More</MaterialCardTitle>
+                  <MaterialCardTitle>Professional Links</MaterialCardTitle>
                 </MaterialCardHeader>
                 <MaterialCardContent>
                   <div className="grid gap-4">
@@ -233,19 +226,6 @@ const Contact = () => {
                 </MaterialCardContent>
               </MaterialCard>
 
-              {/* Availability Note */}
-              <MaterialCard elevation={2} className="bg-gradient-to-r from-primary/5 to-secondary/5 border-primary/20 hover-lift animate-fade-in-delayed">
-                <MaterialCardContent className="p-6">
-                  <div className="text-center">
-                    <Calendar className="w-8 h-8 text-primary mx-auto mb-3 float-animation" />
-                    <h3 className="material-headline-6 text-foreground mb-2">Available for Consulting</h3>
-                    <p className="material-body-2 text-muted-foreground">
-                      Currently available for procurement consulting projects, strategic sourcing initiatives, 
-                      and supply chain optimization engagements. Contact me to discuss your requirements.
-                    </p>
-                  </div>
-                </MaterialCardContent>
-              </MaterialCard>
             </div>
           </div>
         </div>

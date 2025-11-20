@@ -91,39 +91,11 @@ const Services = () => {
                       </div>
                     ))}
                   </div>
-                  
-                  <MaterialButton 
-                    variant="outline" 
-                    size="sm" 
-                    className="w-full mt-4 group-hover:bg-primary group-hover:text-primary-foreground hover-lift"
-                  >
-                    Learn More
-                  </MaterialButton>
                 </MaterialCardContent>
               </MaterialCard>
             ))}
           </div>
 
-          {/* CTA Section */}
-          <div className="text-center mt-16 animate-fade-in-delayed">
-            <MaterialCard elevation={3} className="max-w-4xl mx-auto bg-gradient-to-r from-primary/5 to-secondary/5 border-primary/20 hover-lift">
-              <MaterialCardContent className="p-8">
-                <h3 className="material-headline-5 text-foreground mb-4">Ready to Optimize Your Procurement?</h3>
-                <p className="material-body-1 text-muted-foreground mb-6 max-w-2xl mx-auto">
-                  Leverage my 31 years of experience to transform your procurement operations, reduce costs, 
-                  and build resilient supply chains. Let's discuss your specific challenges and opportunities.
-                </p>
-                <div className="flex flex-wrap gap-4 justify-center">
-                  <MaterialButton variant="default" size="lg" className="px-8 hover-lift">
-                    Schedule Consultation
-                  </MaterialButton>
-                  <MaterialButton variant="outline" size="lg" className="px-8 hover-lift">
-                    View Experience
-                  </MaterialButton>
-                </div>
-              </MaterialCardContent>
-            </MaterialCard>
-          </div>
         </div>
       </div>
     </section>

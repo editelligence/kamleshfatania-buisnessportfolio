@@ -10,30 +10,48 @@ const Portfolio = () => {
       duration: "Jul 2023 – Present",
       location: "Ghaziabad, Uttar Pradesh, India",
       category: "FMCG Leadership",
-      description: "Leading strategic procurement operations, contract management, supplier negotiations, and global sourcing initiatives.",
+      description: "Leading end-to-end procurement operations and international business development with focus on strategic sourcing and supplier relationship management.",
       achievements: [
         "Strategic procurement operations leadership",
-        "Advanced SAP ERP & e-procurement platform management",
-        "Global sourcing initiative implementation",
-        "Cross-functional team leadership"
+        "Contract negotiation and supplier relationship management",
+        "Implementation of e-auction and e-procurement systems",
+        "Global sourcing and vendor development initiatives"
       ],
-      tags: ["Strategic Sourcing", "SAP ERP", "Team Leadership"],
-      icon: Building2
+      tags: [
+        "Contract Negotiation",
+        "Public Procurement",
+        "Spend Analysis",
+        "E-auctions",
+        "Product Development",
+        "Supplier Management",
+        "International Business",
+        "SAP ERP"
+      ],
+      icon: Building2,
+      employmentType: "Full-time"
     },
     {
       title: "Dabur India Limited",
       position: "Joint Manager – Purchase",
       duration: "Jul 2019 – Jun 2023",
-      location: "Ghaziabad, Uttar Pradesh, India",
+      location: "India",
       category: "Procurement Management",
-      description: "Directed domestic and international sourcing, e-sourcing, vendor management, and import/export operations.",
+      description: "Led procurement operations with focus on product sourcing, contract negotiations, and supplier relationship management.",
       achievements: [
-        "Significant cost savings through strategic negotiations",
-        "Optimized procurement processes implementation",
-        "International sourcing strategy development",
-        "Vendor management system enhancement"
+        "Developed and implemented e-sourcing strategies",
+        "Managed import/export operations and documentation",
+        "Optimized freight and logistics operations",
+        "Enhanced supplier relationship management processes"
       ],
-      tags: ["Cost Optimization", "International Trade", "E-sourcing"],
+      tags: [
+        "Contract Negotiation",
+        "Product Sourcing",
+        "Import Export",
+        "Purchase Planning",
+        "Supplier Relationship Management",
+        "Team Management",
+        "Cost Reduction"
+      ],
       icon: TrendingUp
     },
     {
@@ -42,46 +60,177 @@ const Portfolio = () => {
       duration: "Jul 2015 – Jun 2019",
       location: "Ghaziabad, Uttar Pradesh, India",
       category: "Supply Chain Optimization",
-      description: "Managed supplier relationships, product sourcing, and freight logistics with focus on operational efficiency.",
+      description: "Led product sourcing initiatives and managed supplier relationships with focus on cost optimization and operational efficiency.",
       achievements: [
-        "E-sourcing solutions implementation",
-        "Global sourcing strategies development",
-        "Enhanced operational efficiency metrics",
-        "Supplier relationship optimization"
+        "Implemented e-sourcing solutions for streamlined procurement",
+        "Developed and executed global sourcing strategies",
+        "Optimized supplier relationships and performance metrics",
+        "Enhanced freight and logistics management processes"
       ],
-      tags: ["Supplier Relations", "Logistics", "Global Sourcing"],
+      tags: [
+        "Product Sourcing",
+        "Supplier Negotiation",
+        "Import Export",
+        "Purchase Planning",
+        "Freight Management",
+        "Global Sourcing"
+      ],
+      icon: Users
+    },
+     {
+      title: "Dabur India Limited",
+      position: "Associate Manager – Purchase",
+      duration: "Jul 2012 – Jun 2015",
+      location: "India",
+      category: "Supply Chain Optimization",
+      description: "Managed procurement operations with focus on export documentation, supplier relationships, and cost optimization.",
+      achievements: [
+        "Streamlined export documentation processes",
+        "Implemented cost reduction initiatives",
+        "Enhanced supplier relationship management",
+        "Optimized purchase planning and execution"
+      ],
+      tags: [
+        "Product Sourcing",
+        "Export Documentation",
+        "Purchase Planning",
+        "Supplier Management",
+        "Cost Reduction",
+        "Export Administration"
+      ],
+      icon: Users
+    },
+    {
+      title: "Dabur India Limited",
+      position: "Senior Officer Purchase",
+      duration: "Jul 2010 – Jun 2012",
+      location: "India",
+      category: "Supply Chain Optimization",
+      description: "Handled procurement operations with emphasis on supplier management and cost optimization.",
+      achievements: [
+        "Developed supplier relationships and negotiation strategies",
+        "Implemented purchase planning improvements",
+        "Managed export documentation and compliance",
+        "Achieved significant cost reductions through strategic sourcing"
+      ],
+      tags: [
+        "Product Sourcing",
+        "Supplier Negotiation",
+        "Export Documentation",
+        "Purchase Planning",
+        "Cost Reduction",
+        "Global Sourcing"
+      ],
+      icon: Users
+    },
+    {
+      title: "Dabur India Limited",
+      position: "Officer Purchase",
+      duration: "Apr 2007 – Jun 2010",
+      location: "Sahibabad, Ghaziabad, Uttar Pradesh",
+      category: "Supply Chain Optimization",
+      description: "Single point of contact for providing timely RM/PM to overseas manufacturing locations and execution of export orders. Managed export/import logistics, documentation & payments, shipment/clearance planning and coordination.",
+      achievements: [
+        "Coordinated with manufacturing plants for timely delivery",
+        "Managed export/import logistics and documentation",
+        "Handled bank submissions and agency coordination",
+        "Optimized shipment and clearance processes"
+      ],
+      tags: [
+        "Import Export",
+        "Logistics Management",
+        "Documentation",
+        "Supplier Coordination",
+        "International Business"
+      ],
       icon: Users
     },
     {
       title: "Cadila Healthcare Ltd. (API Division)",
       position: "Officer – Purchase (Import Division)",
       duration: "Dec 2005 – Mar 2007",
-      location: "Ahmedabad, India",
+      location: "Ahmedabad",
       category: "Pharmaceutical Procurement",
-      description: "Procured raw materials and intermediates for API production with focus on quality and compliance.",
+      description: "Managed purchasing of raw materials and intermediates for API production, handling overseas supplier interactions, documentation, and compliance requirements.",
       achievements: [
-        "International supplier interaction management",
-        "Import documentation optimization",
-        "Freight negotiation excellence",
-        "Customs clearance process streamlining"
+        "Managed end-to-end import procurement processes",
+        "Optimized cost through strategic negotiations",
+        "Streamlined customs clearance procedures",
+        "Enhanced supplier relationship management"
       ],
-      tags: ["Pharmaceutical", "API", "Compliance"],
+      tags: [
+        "API Procurement",
+        "Import Documentation",
+        "Supplier Negotiation",
+        "Customs Clearance",
+        "Cost Optimization"
+      ],
+      icon: Briefcase
+    },
+    {
+      title: "Maheshraj Chemical Private Limited",
+      position: "Assistant Manager",
+      duration: "Dec 2003 – Nov 2005",
+      location: "Ahmedabad",
+      category: "Chemicals Industry",
+      description: "Led procurement and import/export operations for chemical intermediates manufacturing unit. Managed vendor relationships, regulatory compliance, and documentation processes.",
+      achievements: [
+        "Streamlined End-to-End Purchase & Export/Import Operations",
+        "Enhanced Financial & Regulatory Compliance Reporting",
+        "Strengthened Vendor & Bank Relationships for Cost & Process Optimization",
+        "Optimized Customs clearance processes and documentation"
+      ],
+      tags: [
+        "Chemical Industry",
+        "Dyes & Intermediates",
+        "Regulatory Compliance",
+        "Import Export",
+        "Vendor Management"
+      ],
       icon: Briefcase
     },
     {
       title: "Ashima Ltd.",
       position: "Executive – Imports & Exports",
       duration: "Mar 1996 – Nov 2003",
-      location: "Ahmedabad, India",
-      category: "Textile Industry",
-      description: "Managed procurement, customs clearance, and import/export operations for leading textile manufacturer.",
+      location: "Ahmedabad",
+      category: "Composite Textiles Manufacturing Group",
+      description: "Handled end-to-end import/export operations for a leading integrated textile manufacturer. Managed international trade documentation, compliance, and customs processes.",
       achievements: [
-        "Foreign supplier negotiation expertise",
-        "Government licensing coordination",
-        "Documentation process optimization",
-        "International trade compliance management"
+        "Led negotiations with international suppliers",
+        "Managed government licensing and compliance",
+        "Optimized documentation and clearance processes",
+        "Enhanced international trade operations"
       ],
-      tags: ["Textile", "Import/Export", "Compliance"],
+      tags: [
+        "Textile Industry",
+        "Import Export",
+        "Trade Compliance",
+        "Documentation",
+        "Supplier Relations"
+      ],
+      icon: Building2
+    },
+     {
+      title: "Kaytee Cotsynth Industries Limited",
+      position: "Assistant",
+      duration: "Dec 1994 – Feb 1996",
+      location: "Charadva, Morbi",
+      category: "Cotton Yarn Manufacturing Group",
+      description: "Started career in procurement and supply chain management at a cotton yarn manufacturing unit. Learned fundamentals of procurement, vendor management, and documentation processes.",
+      achievements: [
+        "Learned procurement operations fundamentals",
+        "Gained supply chain process knowledge",
+        "Developed vendor coordination skills",
+        "Mastered basic documentation practices"
+      ],
+      tags: [
+        "Textile Industry",
+        "Procurement",
+        "Supply Chain",
+        "Documentation",
+        "Vendor Relations"
+      ],
       icon: Building2
     },
     {
@@ -194,14 +343,7 @@ const Portfolio = () => {
                       ))}
                     </div>
                     
-                    <MaterialButton 
-                      variant="outline" 
-                      size="sm" 
-                      className="w-full mt-4 group-hover:bg-primary group-hover:text-primary-foreground hover-lift"
-                    >
-                      <ExternalLink className="w-4 h-4 mr-2" />
-                      View Details
-                    </MaterialButton>
+
                   </MaterialCardContent>
                 </MaterialCard>
               );

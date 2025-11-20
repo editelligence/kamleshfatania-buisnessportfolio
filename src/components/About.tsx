@@ -1,6 +1,33 @@
 import { MaterialCard, MaterialCardContent, MaterialCardHeader, MaterialCardTitle } from "@/components/ui/material-card";
 import { TrendingUp, Users, Target, Award, Globe, ShoppingCart } from "lucide-react";
 
+// Add glowing effect styles
+const glowStyles = `
+  .glow-text {
+    text-shadow: 0 0 10px rgba(var(--primary-rgb), 0.3),
+                 0 0 20px rgba(var(--primary-rgb), 0.3),
+                 0 0 30px rgba(var(--primary-rgb), 0.2);
+    transition: text-shadow 0.3s ease;
+  }
+  .glow-text:hover {
+    text-shadow: 0 0 20px rgba(var(--primary-rgb), 0.5),
+                 0 0 30px rgba(var(--primary-rgb), 0.4),
+                 0 0 40px rgba(var(--primary-rgb), 0.3);
+  }
+  .glow-text-subtle {
+    text-shadow: 0 0 10px rgba(var(--foreground-rgb), 0.2);
+    transition: text-shadow 0.3s ease;
+  }
+  .glow-text-subtle:hover {
+    text-shadow: 0 0 15px rgba(var(--foreground-rgb), 0.3);
+  }
+  @keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.8; }
+    100% { opacity: 1; }
+  }
+`;
+
 const About = () => {
   const achievements = [
     {
@@ -29,6 +56,12 @@ const About = () => {
     <section id="about" className="py-20 bg-surface">
       <div className="container mx-auto px-6">
         <div className="max-w-6xl mx-auto">
+          {/* Title Header */}
+          <div className="text-center mb-8 animate-fade-in">
+            <h1 className="text-3xl md:text-4xl font-bold text-primary mb-2 animate-pulse glow-text">Senior Joint Manager – Purchase</h1>
+            <h2 className="text-2xl md:text-3xl font-semibold text-foreground/90 glow-text-subtle">Dabur India Limited</h2>
+          </div>
+
           {/* Section Header */}
           <div className="text-center mb-16 animate-fade-in">
             <h2 className="material-headline-3 text-foreground mb-4">About Me</h2>
@@ -47,8 +80,8 @@ const About = () => {
               <div>
                 <h3 className="material-headline-5 text-foreground mb-4">Professional Journey</h3>
                 <div className="space-y-4 text-muted-foreground material-body-1">
-                  <p>
-                    Currently serving as Senior Joint Manager – Purchase at Dabur India Limited, I lead strategic 
+                  <p className="text-lg font-medium mb-4">
+                    Currently serving as <span className="text-xl font-semibold text-primary">Senior Joint Manager – Purchase at Dabur India Limited</span>, I lead strategic 
                     procurement operations, contract management, and global sourcing initiatives. My extensive 
                     experience spans across diverse industries including FMCG, pharmaceuticals, chemicals, and textiles.
                   </p>
@@ -58,6 +91,59 @@ const About = () => {
                     and sustainable business growth.
                   </p>
                 </div>
+                <div className="mt-6">
+                  <h4 className="material-headline-6 text-foreground mb-4">Companies I've Worked With</h4>
+                  <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+                    <a 
+                      href="https://www.dabur.com" 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="group p-4 bg-surface-variant rounded-lg hover:elevation-3 material-transition flex items-center justify-center"
+                    >
+                      <img 
+                        src="/images/companies/dabur-logo.png" 
+                        alt="Dabur India Limited" 
+                        className="h-12 w-auto opacity-80 group-hover:opacity-100 transition-opacity"
+                      />
+                    </a>
+                    <a 
+                      href="https://maheshraj.com/" 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="group p-4 bg-surface-variant rounded-lg hover:elevation-3 material-transition flex items-center justify-center"
+                    >
+                      <img 
+                        src="/images/companies/maheshraj-logo.png" 
+                        alt="Maheshraj Chemicals Private Limited" 
+                        className="h-12 w-auto opacity-80 group-hover:opacity-100 transition-opacity"
+                      />
+                    </a>
+                    <a 
+                      href="https://www.zyduslife.com/" 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="group p-4 bg-surface-variant rounded-lg hover:elevation-3 material-transition flex items-center justify-center"
+                    >
+                      <img 
+                        src="/images/companies/zydus-logo.png" 
+                        alt="Zydus (Cadila Healthcare)" 
+                        className="h-12 w-auto opacity-80 group-hover:opacity-100 transition-opacity"
+                      />
+                    </a>
+                    <a 
+                      href="https://www.ashima.in" 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="group p-4 bg-surface-variant rounded-lg hover:elevation-3 material-transition flex items-center justify-center"
+                    >
+                      <img 
+                        src="/images/companies/ashima-logo.png" 
+                        alt="Ashima Ltd" 
+                        className="h-12 w-auto opacity-80 group-hover:opacity-100 transition-opacity"
+                      />
+                    </a>
+                  </div>
+                </div>
               </div>
 
               <div>
@@ -66,7 +152,7 @@ const About = () => {
                   {[
                     "Strategic Sourcing & Procurement Management", 
                     "Supplier & Vendor Relationship Management", 
-                    "Contract Negotiation & Public Procurement", 
+                    "Contract Negotiation & Procurement", 
                     "Import/Export Operations & International Business",
                     "Supply Chain & Inventory Management", 
                     "Cost Reduction & Spend Analysis", 
@@ -106,20 +192,37 @@ const About = () => {
                 </div>
               </div>
 
-              <div>
+              <div className="overflow-x-auto">
                 <h3 className="material-headline-5 text-foreground mb-4">Key Certifications</h3>
-                <div className="space-y-2">
+                <div className="space-y-2 min-w-max pr-6">
                   {[
-                    "Six Sigma Yellow Belt (6SigmaStudy)",
-                    "Successful Negotiation (University of Michigan)",
-                    "Diploma in Operations Management",
-                    "Lean Six Sigma Green Belt",
-                    "Supply Chain & Inventory Management",
-                    "Food and Beverage Management (Università Bocconi)"
+                    "Six Sigma Green Belt - Certified by **6sigmastudy, USA**",
+                    "Certificate in Successful Negotiation: Essential Strategies and Skills - Certified by **University of Michigan**",
+                    "Cehouse Management: Inventory, Stock and Supply Chains - Certified by **Asean Online Education AOE**",
+                    "Certrtificate Programme in Public Procurement - Certified by **The World Bank**",
+                    "Certificate in Negotiation - Certified by **NG Study AZ**",
+                    "Certificate in Contract Management - Certified by **The World Bank**",
+                    "Supply Chain & Inventory Management - Certified by **Asean Online Education AOE**",
+                    "Certification in Sustainability in Corporations and Business- Certified by **Alison - CPD, UK**",
+                    "Diploma in International Convention and Maritime Law - Certified by **Asean Online Education AOE**",
+                    "Certificate in Strategic Business Management - Certified by **Asean Online Education AOE**",
+                    "Diploma in Operations Management - Certified by **Asean Online Education AOE**",
+                    "Certification Course: Thermal Processing of Foods: Food Packaging and Regulations - Certified by **Alison - CPD, UK**",
+                    "Wareification in Ayurveda: The Science of Life  - Certified by **Alison - CPD, UK**",
+                    "Effective Leadership Skills and Strategies - Certified by **Asean Online Education AOE**",
+                    "Diploma in Electric Vehicle Technology - Certified by **Asean Online Education AOE**",
+                    "Certification in Food and Beverage Management - Certified by **Università Bocconi, Italy**",
+                    "Certification for Fundamentals of Risk Management - Certified by **World Health Organisation**",
+                    "Diploma in Economics: Microeconomics - Certified by **Alison - CPD, UK**"
+
                   ].map((cert, index) => (
-                    <div key={cert} className="flex items-center space-x-2 animate-fade-in stagger-animation" style={{'--stagger': index} as React.CSSProperties}>
-                      <Award className="w-4 h-4 text-secondary" />
-                      <span className="material-body-2 text-muted-foreground">{cert}</span>
+                    <div key={cert} className="flex items-center space-x-2 animate-fade-in stagger-animation whitespace-nowrap" style={{'--stagger': index} as React.CSSProperties}>
+                      <Award className="w-4 h-4 text-secondary flex-shrink-0" />
+                      <span className="material-body-2 text-muted-foreground">
+                        {cert.split('**').map((part, i) => 
+                          i % 2 === 0 ? part : <span key={i} className="font-bold text-primary">{part}</span>
+                        )}
+                      </span>
                     </div>
                   ))}
                 </div>
