@@ -18,13 +18,13 @@ const Footer = () => {
             <div className="lg:col-span-2">
               <h3 className="material-headline-6 text-primary mb-4">Kamlesh Fatania</h3>
               <p className="material-body-2 text-muted-foreground mb-6 max-w-md">
-                Senior procurement and supply chain professional with 31+ years of experience 
-                across FMCG, pharmaceutical, chemical, and textile industries. Expert in strategic 
+                Senior procurement and supply chain professional with 31+ years of experience
+                across FMCG, pharmaceutical, chemical, and textile industries. Expert in strategic
                 sourcing, global procurement, and operational excellence.
               </p>
               <div className="flex space-x-3">
                 <MaterialButton variant="ghost" size="icon" asChild>
-                  <a href="mailto:kamlesh.fatania@dabur.com" className="hover:text-primary">
+                  <a href="mailto:kamleshfatania24@gmail.com" className="hover:text-primary">
                     <Mail className="h-5 w-5" />
                   </a>
                 </MaterialButton>
@@ -95,7 +95,7 @@ const Footer = () => {
                 © {currentYear} Kamlesh Fatania. All rights reserved.
               </p>
             </div>
-            
+
             <div className="flex items-center space-x-6">
               <span className="material-body-2 text-muted-foreground">
                 Available for consulting projects

@@ -67,7 +67,7 @@ const Hero = () => {
 
   useEffect(() => {
     const interval = setInterval(() => {
-      setCurrentThoughtIndex((prevIndex) => 
+      setCurrentThoughtIndex((prevIndex) =>
         prevIndex === businessThoughts.length - 1 ? 0 : prevIndex + 1
       );
     }, 6000); // Change every 6 seconds
@@ -79,14 +79,14 @@ const Hero = () => {
     <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-background to-surface-variant relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0 bg-grid-pattern opacity-5"></div>
-      
+
       <div className="container mx-auto px-6 py-20 relative z-10">
         <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
           {/* Content */}
           <div className="space-y-8 animate-slide-in-left">
             <div className="space-y-4">
               <h1 className="material-headline-2 text-foreground font-light">
-                Kamlesh <span className="text-primary font-normal">Fatania</span>
+                <span className="text-primary">Kamlesh Fatania</span>
               </h1>
               <div className="material-headline-5 text-muted-foreground font-light animate-fade-in-delayed">
                 Senior Procurement & Supply Chain Leader
@@ -95,23 +95,23 @@ const Hero = () => {
                 Senior Joint Manager – Purchase | Dabur India Limited
               </div>
             </div>
-            
+
             <p className="material-body-1 text-muted-foreground max-w-lg leading-relaxed animate-fade-in-delayed">
               Highly accomplished procurement and supply chain professional with over 31 years of experience across leading FMCG, pharmaceutical, chemical, and textile companies. Expert in strategic sourcing, global procurement, and operational excellence.
             </p>
-            
+
             <div className="flex flex-wrap gap-4 pt-4 animate-fade-in-delayed">
-              <MaterialButton 
-                variant="default" 
+              <MaterialButton
+                variant="default"
                 size="lg"
                 onClick={() => scrollToSection('contact')}
                 className="text-base px-8 hover-lift"
               >
                 Get In Touch
               </MaterialButton>
-              
-              <MaterialButton 
-                variant="default" 
+
+              <MaterialButton
+                variant="default"
                 size="lg"
                 onClick={() => {
                   const link = document.createElement('a');
@@ -128,7 +128,7 @@ const Hero = () => {
               </MaterialButton>
             </div>
           </div>
-          
+
           {/* Hero Image */}
           <div className="relative flex justify-center lg:justify-end animate-slide-in-right">
             <div className="relative">
@@ -143,8 +143,8 @@ const Hero = () => {
                 <div className="flex justify-center">
                   <Recommendations
                     trigger={
-                      <MaterialButton 
-                        variant="default" 
+                      <MaterialButton
+                        variant="default"
                         size="lg"
                         className="text-base px-8 hover-lift bg-blue-500 hover:bg-blue-600 transition-all duration-300 active:scale-95 transform"
                       >
@@ -156,12 +156,12 @@ const Hero = () => {
               </div>
               {/* Decorative elements */}
               <div className="absolute -top-4 -right-4 w-20 h-20 bg-secondary rounded-full opacity-20 float-animation"></div>
-              <div className="absolute -bottom-6 -left-6 w-16 h-16 bg-primary rounded-full opacity-30 float-animation" style={{animationDelay: '1s'}}></div>
+              <div className="absolute -bottom-6 -left-6 w-16 h-16 bg-primary rounded-full opacity-30 float-animation" style={{ animationDelay: '1s' }}></div>
             </div>
           </div>
         </div>
       </div>
-      
+
       {/* Business Thoughts Carousel */}
       <div className="absolute bottom-24 left-1/2 transform -translate-x-1/2 w-full max-w-2xl px-4">
         <div className="text-center">
@@ -169,11 +169,10 @@ const Hero = () => {
             {businessThoughts.map((thought, index) => (
               <div
                 key={index}
-                className={`absolute w-full transition-all duration-1000 transform ${
-                  currentThoughtIndex === index
+                className={`absolute w-full transition-all duration-1000 transform ${currentThoughtIndex === index
                     ? "translate-y-0 opacity-100"
                     : "translate-y-full opacity-0"
-                }`}
+                  }`}
               >
                 <p className="text-lg text-muted-foreground/80 italic">{thought}</p>
               </div>
